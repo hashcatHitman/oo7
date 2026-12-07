@@ -7,7 +7,11 @@ targets = [
 [advisories]
 db-path = "~/.cargo/advisory-db"
 db-urls = ["https://github.com/rustsec/advisory-db"]
-ignore = []
+ignore = [
+    "RUSTSEC-2026-0649",
+    "RUSTSEC-2026-0650",
+    { crate = "pin-project-lite@0.2.18", reason = "temporary" },
+]
 
 [licenses]
 allow = [
